@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+    id 'org.jetbrains.kotlin.android' version '2.0.20'
+}
+android {
+    namespace 'com.p11powermanager'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.p11powermanager'
+        minSdk 30
+        targetSdk 30
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies { testImplementation 'junit:junit:4.13.2' }
+kotlin { jvmToolchain(17) }

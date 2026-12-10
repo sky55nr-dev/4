@@ -1,0 +1,8 @@
+/.gradle/
+/.gradle-user/
+/.android/
+/.kotlin/
+/build/
+/app/build/
+local.properties
+*.jks
